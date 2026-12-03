@@ -9,7 +9,7 @@ export function FinalCta({
   contactForm: ContactFormContent
 }) {
   return (
-    <section id="contact" className="border-t border-border bg-secondary/40">
+    <section id="contact" className="scroll-mt-20 border-t border-border bg-secondary/40">
       <div className="mx-auto max-w-2xl px-5 py-14 sm:py-24">
         <div className="text-center">
           <h2 className="font-sans text-2xl font-semibold tracking-tight text-foreground text-balance sm:text-4xl">

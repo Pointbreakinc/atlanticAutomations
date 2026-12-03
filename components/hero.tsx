@@ -18,6 +18,9 @@ export function Hero({ content }: { content: HeroContent }) {
       >
         {content.ctaLabel}
       </a>
+      <a href="#case-studies" className="mt-2 inline-flex min-h-11 items-center justify-center px-5 text-sm font-semibold underline underline-offset-4 sm:ml-3">
+        See client projects
+      </a>
     </section>
   )
 }

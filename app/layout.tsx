@@ -6,12 +6,33 @@ import './globals.css'
 const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' })
+const siteUrl = 'https://www.atlanticautomations.ca'
 
 export const metadata: Metadata = {
-  title: 'Atlantic Automations: Custom automations that save you time and make you money',
+  metadataBase: new URL(siteUrl),
+  title: 'Business Automation in Atlantic Canada | Atlantic Automations',
   description:
-    'We help Atlantic Canada business owners save time and increase profits with custom automations tailored to their business. If it won\'t save you time or make you money, we won\'t build it. Book a free call.',
-  generator: 'v0.app',
+    'Custom business automation for Atlantic Canada. Automate lead follow-up, guest bookings, job costing and invoicing. Request a free 30-minute consultation.',
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    locale: 'en_CA',
+    url: siteUrl,
+    siteName: 'Atlantic Automations',
+    title: 'Business Automation in Atlantic Canada | Atlantic Automations',
+    description:
+      'Custom systems for lead follow-up, guest bookings, job costing and invoicing across Atlantic Canada.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Business Automation in Atlantic Canada | Atlantic Automations',
+    description:
+      'Custom systems for lead follow-up, guest bookings, job costing and invoicing across Atlantic Canada.',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
   icons: {
     icon: '/images/aa-logo.png',
     apple: '/images/aa-logo.png',
@@ -33,6 +54,26 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable} bg-background`}
     >
       <body className="font-sans antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'ProfessionalService',
+              name: 'Atlantic Automations',
+              url: siteUrl,
+              logo: `${siteUrl}/images/aa-logo.png`,
+              description:
+                'Custom business automation for companies across Atlantic Canada.',
+              areaServed: [
+                'Newfoundland and Labrador',
+                'Nova Scotia',
+                'New Brunswick',
+                'Prince Edward Island',
+              ],
+            }).replace(/</g, '\\u003c'),
+          }}
+        />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

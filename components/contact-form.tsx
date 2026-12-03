@@ -31,7 +31,7 @@ export function ContactForm({ content }: { content: ContactFormContent }) {
 
   if (status === "done") {
     return (
-      <div className="rounded-2xl border border-border bg-card p-6 text-center shadow-sm sm:p-8">
+      <div role="status" className="rounded-2xl border border-border bg-card p-6 text-center shadow-sm sm:p-8">
         <h3 className="font-sans text-xl font-semibold text-foreground text-balance sm:text-2xl">
           {content.successHeading}
         </h3>
@@ -61,7 +61,7 @@ export function ContactForm({ content }: { content: ContactFormContent }) {
         />
       </div>
 
-      {status === "error" && <p className="mt-4 text-sm text-destructive">{error}</p>}
+      {status === "error" && <p role="alert" className="mt-4 text-sm text-destructive">{error}</p>}
 
       <button
         type="submit"
