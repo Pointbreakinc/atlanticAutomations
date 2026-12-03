@@ -36,14 +36,14 @@ export const DEFAULT_CONTENT: SiteContent = {
     name: "Atlantic Automations",
     logoUrl: "/images/aa-logo.png",
     tagline: "The foundation every business needs",
-    ctaLabel: "Book a free call",
+    ctaLabel: "Request a free call",
   },
   hero: {
     eyebrow: "The foundation every business needs",
-    headline: "You've built a good business. Now let's make it run without you in every room.",
+    headline: "Custom business automation for Atlantic Canada",
     subheadline:
-      "Custom automations that give Atlantic Canada business owners their time back and put more money on the bottom line, by fixing the manual work you've just gotten used to.",
-    ctaLabel: "Book my free call",
+      "Automate lead follow-up, guest bookings, job costing and invoicing so your team spends less time on repetitive work.",
+    ctaLabel: "Request a free call",
   },
   qualify: {
     heading: "Sound familiar?",
@@ -97,16 +97,16 @@ export const DEFAULT_CONTENT: SiteContent = {
   },
   contactForm: {
     noteText: "Free 30-minute call. No pressure, no jargon, just a plan.",
-    submitLabel: "Book my free call",
+    submitLabel: "Request my free call",
     messageLabel: "What do you want to automate?",
     messagePlaceholder: "Missed calls, follow-ups, scheduling...",
     successHeading: "Got it. I'll be in touch within one business day.",
     successSubtext: "Check your inbox for a note from me to book your free 30-minute call.",
   },
   finalCta: {
-    heading: "Let's find the one thing worth automating, free.",
+    heading: "Request a free 30-minute consultation",
     subheading:
-      "Book a free call and we'll break down your business, find your biggest time-and-money leak, and map out exactly how to fix it. You keep the plan either way.",
+      "Tell us where your team is losing time. We'll email you to set up a call and walk through what you could automate first.",
   },
   settings: {
     webhookUrl: process.env.MAKE_WEBHOOK_URL ?? "",

@@ -8,10 +8,9 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope' })
 
 export const metadata: Metadata = {
-  title: 'Atlantic Automations: Custom automations that save you time and make you money',
+  title: 'Business Automation in Atlantic Canada | Atlantic Automations',
   description:
-    'We help Atlantic Canada business owners save time and increase profits with custom automations tailored to their business. If it won\'t save you time or make you money, we won\'t build it. Book a free call.',
-  generator: 'v0.app',
+    'Custom business automation for Atlantic Canada. Automate lead follow-up, guest bookings, job costing and invoicing. Request a free 30-minute consultation.',
   icons: {
     icon: '/images/aa-logo.png',
     apple: '/images/aa-logo.png',
