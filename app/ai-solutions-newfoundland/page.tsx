@@ -27,7 +27,8 @@ export default function NewfoundlandAiSolutions() {
         <section className="mt-12">
           <h2 className="text-2xl font-semibold">What can we automate?</h2>
           <ul className="mt-4 divide-y divide-border border-y border-border">
-            <li className="py-4"><Link className="font-semibold underline underline-offset-4" href="/services/lead-follow-up">AI reception and lead follow-up</Link><p className="mt-1 text-muted-foreground">Answer inbound calls, respond to web inquiries, and route requests to the right person.</p></li>
+            <li className="py-4"><Link className="font-semibold underline underline-offset-4" href="/ai-receptionist-newfoundland">AI receptionist</Link><p className="mt-1 text-muted-foreground">Answer inbound calls, capture inquiries, and transfer calls to your team.</p></li>
+            <li className="py-4"><Link className="font-semibold underline underline-offset-4" href="/services/lead-follow-up">Lead follow-up</Link><p className="mt-1 text-muted-foreground">Respond to new inquiries and route requests to the right person.</p></li>
             <li className="py-4"><Link className="font-semibold underline underline-offset-4" href="/services/booking-automation">Booking automation</Link><p className="mt-1 text-muted-foreground">Connect direct reservations with payments and availability for properties and hospitality teams.</p></li>
             <li className="py-4"><Link className="font-semibold underline underline-offset-4" href="/services/job-costing-invoicing">Job costing and invoicing</Link><p className="mt-1 text-muted-foreground">Carry job details into cost calculations and invoices so staff enter the same information fewer times.</p></li>
           </ul>
