@@ -10,7 +10,7 @@ const siteUrl = 'https://www.atlanticautomations.ca'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Business Automation in Atlantic Canada | Atlantic Automations',
+  title: 'Atlantic Automations | Custom AI & Business Automation in Atlantic Canada',
   description:
     'Custom business automation for Atlantic Canada. Automate lead follow-up, guest bookings, job costing and invoicing. Request a free 30-minute consultation.',
   alternates: { canonical: '/' },
@@ -57,9 +57,18 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+            __html: JSON.stringify([
+              {
+                '@context': 'https://schema.org',
+                '@type': 'WebSite',
+                name: 'Atlantic Automations',
+                url: `${siteUrl}/`,
+                publisher: { '@id': `${siteUrl}/#business` },
+              },
+              {
               '@context': 'https://schema.org',
               '@type': 'ProfessionalService',
+              '@id': `${siteUrl}/#business`,
               name: 'Atlantic Automations',
               url: siteUrl,
               logo: `${siteUrl}/images/aa-logo.png`,
@@ -71,7 +80,8 @@ export default function RootLayout({
                 'New Brunswick',
                 'Prince Edward Island',
               ],
-            }).replace(/</g, '\\u003c'),
+              },
+            ]).replace(/</g, '\\u003c'),
           }}
         />
         {children}

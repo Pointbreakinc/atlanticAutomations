@@ -6,6 +6,7 @@ export function SiteFooter() {
     <footer className="border-t border-border">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-5 py-7 text-center sm:px-6 sm:py-8">
         <nav aria-label="Services" className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+          <Link href="/ai-solutions-newfoundland" className="text-muted-foreground hover:text-foreground">AI solutions in Newfoundland</Link>
           {services.map((service) => (
             <Link key={service.slug} href={`/services/${service.slug}`} className="text-muted-foreground hover:text-foreground">
               {service.name}
