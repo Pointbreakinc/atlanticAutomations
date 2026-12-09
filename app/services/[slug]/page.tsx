@@ -67,6 +67,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <div className="rounded-2xl bg-accent p-6 text-accent-foreground sm:p-8">
               <h2 className="text-2xl font-semibold">Built around the real workflow</h2>
               <p className="mt-4 leading-relaxed opacity-90">{service.proof}</p>
+              {service.slug === 'booking-automation' && (
+                <Link href="/case-studies/rocky-brook-acres" className="mt-4 inline-flex font-semibold underline underline-offset-4">
+                  Read the Rocky Brook Acres case study
+                </Link>
+              )}
             </div>
           </div>
         </section>
