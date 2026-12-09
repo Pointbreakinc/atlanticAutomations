@@ -10,6 +10,8 @@ import { getSiteContent } from "@/lib/content"
 import { Services } from "@/components/services"
 import { FrequentlyAskedQuestions } from "@/components/frequently-asked-questions"
 
+import Link from "next/link"
+
 export const dynamic = "force-dynamic"
 
 export default async function Page() {
@@ -24,6 +26,11 @@ export default async function Page() {
         <div id="case-studies" className="scroll-mt-20">
           <CaseStudies content={content.caseStudies} />
         </div>
+        <aside aria-label="BayFM interview" className="mx-auto max-w-5xl px-5 pb-8">
+          <Link href="/about/noah-blanchard#episode-title" className="inline-flex min-h-11 items-center font-semibold text-accent underline underline-offset-4">
+            Listen to Noah Blanchard on BayFM
+          </Link>
+        </aside>
         <Qualify content={content.qualify} />
         <Process content={content.process} />
         <Stats content={content.stats} />
