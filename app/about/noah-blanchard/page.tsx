@@ -38,6 +38,9 @@ export default function NoahBlanchardPage() {
           Listen to Noah’s October 2 interview on Rising Voices
         </a>
       </p>
+      <p className="mt-6">
+        <Link href="/case-studies/rocky-brook-acres" className="font-semibold underline underline-offset-4">See the Rocky Brook Acres booking project</Link>
+      </p>
       <Link href="/#contact" className="mt-8 inline-flex min-h-11 items-center rounded-lg bg-accent px-6 py-3 font-semibold text-accent-foreground">
         Request a free call
       </Link>
