@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     { url: 'https://www.atlanticautomations.ca/about/noah-blanchard' },
     { url: 'https://www.atlanticautomations.ca/ai-solutions-newfoundland' },
+    { url: 'https://www.atlanticautomations.ca/ai-receptionist-newfoundland' },
     { url: 'https://www.atlanticautomations.ca/case-studies/rocky-brook-acres' },
     ...services.map((service) => ({
       url: `https://www.atlanticautomations.ca/services/${service.slug}`,
