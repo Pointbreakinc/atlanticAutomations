@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 1,
     },
+    { url: 'https://www.atlanticautomations.ca/about/noah-blanchard' },
     ...services.map((service) => ({
       url: `https://www.atlanticautomations.ca/services/${service.slug}`,
       changeFrequency: 'monthly' as const,

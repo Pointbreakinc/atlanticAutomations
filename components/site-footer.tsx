@@ -12,6 +12,9 @@ export function SiteFooter() {
             </Link>
           ))}
         </nav>
+        <Link href="/about/noah-blanchard" className="text-sm font-semibold underline underline-offset-4">
+          Listen to Noah Blanchard on BayFM
+        </Link>
         <p className="text-sm text-muted-foreground">
           {"© "}
           {new Date().getFullYear()} Atlantic Automations
