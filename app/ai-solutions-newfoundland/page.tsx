@@ -41,7 +41,13 @@ export default function NewfoundlandAiSolutions() {
         <section className="mt-10 space-y-5">
           <h2 className="text-2xl font-semibold">Questions before you get started</h2>
           <div><h3 className="font-semibold">What is AI automation for a small business?</h3><p className="mt-2 leading-relaxed">AI automation connects tools such as your phone system, website forms, and CRM to handle routine work. For example, an AI receptionist can answer an after-hours call, collect the reason for calling, and send it to the right person for follow-up.</p></div>
-          <div><h3 className="font-semibold">What should a small business automate first?</h3><p className="mt-2 leading-relaxed">Start with a repeated task that has a clear cost. If requests sit unanswered while your team is on a job, faster lead follow-up may be a better first project than automating the whole office.</p></div>
+          <div>
+            <h3 className="font-semibold">What should a small business automate first?</h3>
+            <p className="mt-2 leading-relaxed">Start with a repeated task that has a clear cost. If requests sit unanswered while your team is on a job, faster lead follow-up may be a better first project than automating the whole office.</p>
+            <Link href="/guides/what-to-automate-first" className="mt-1 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+              Use the seven-day checklist to pick your first automation
+            </Link>
+          </div>
           <div><h3 className="font-semibold">Can you connect to the software we already use?</h3><p className="mt-2 leading-relaxed">Often, yes. We check what your tools can share, what needs staff approval, and which steps can run automatically before recommending a setup.</p></div>
           <div><h3 className="font-semibold">Do you work outside Newfoundland?</h3><p className="mt-2 leading-relaxed">Yes. Atlantic Automations works with businesses across Atlantic Canada.</p></div>
         </section>
