@@ -60,6 +60,9 @@ export default function NoahBlanchardPage() {
           Sarah Parsons and Noah talk about practical ways small businesses can use AI. They cover online presence, faster responses to inquiries, and how to keep a human available when customers need one.
         </p>
         <InterviewPlayer chapters={chapters} />
+        <Link href="/guides/what-to-automate-first" className="mt-5 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+          Read the guide to choosing your first business automation
+        </Link>
       </section>
       <p className="mt-8 leading-relaxed text-muted-foreground">
         BayFM previously featured Noah and his work at Point Break Systems.{" "}
